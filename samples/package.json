@@ -11,8 +11,8 @@
   "author": "Tiago Siebler",
   "license": "MIT",
   "dependencies": {
-    "binance": "^2.15.22",
-    "bybit-api": "^4.4.5",
+    "binance": "^3.6.14",
+    "bybit-api": "^4.8.7",
     "orderbooks": "^1.1.14"
   }
 }
