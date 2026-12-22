@@ -1,6 +1,6 @@
 # OrderBooks Store [![npm version](https://img.shields.io/npm/v/orderbooks.svg)][1] [![npm size](https://img.shields.io/bundlephobia/min/orderbooks.svg)][1] [![npm downloads](https://img.shields.io/npm/dt/orderbooks.svg)][1]
 
-[![CodeFactor](https://www.codefactor.io/repository/github/tiagosiebler/orderbooks/badge)](https://www.codefactor.io/repository/github/tiagosiebler/orderbooks)
+[![CodeFactor](https://www.codefactor.io/repository/github/sieblyio/orderbooks/badge)](https://www.codefactor.io/repository/github/sieblyio/orderbooks)
 
 [1]: https://www.npmjs.com/package/orderbooks
 
@@ -8,7 +8,7 @@ A minimal set of utilities for handling orderbook snapshots and delta updates, w
 
 ## Issues & Discussion
 
-- Issues? Check the [issues tab](https://github.com/tiagosiebler/orderbooks/issues).
+- Issues? Check the [issues tab](https://github.com/sieblyio/orderbooks/issues).
 - Discuss & collaborate with other node devs? Join our [Node.js Algo Traders](https://t.me/nodetraders) engineering community on telegram.
 
 ## Documentation
@@ -21,8 +21,8 @@ A minimal set of utilities for handling orderbook snapshots and delta updates, w
 
 Check out our JavaScript/TypeScript/Node.js SDKs & Projects:
 
-- Visit our website: [Siebly JavaScript SDKs for Crypto Exchange APIs](https://siebly.io/)
-- Visit our rich technical documentation: [Documentation for Siebly JavaScript SDKs](https://sieblyio.github.io/docs)
+- Visit our website: [Siebly JavaScript SDKs for Crypto Exchange APIs](https://siebly.io/) ([siebly.com](https://siebly.com/))
+- Visit our rich technical documentation: [Documentation for Siebly JavaScript SDKs](https://docs.siebly.com/)
 - Try our REST API & WebSocket SDKs published on npmjs & open-sourced on GitHub:
   - [Bybit JavaScript SDK: bybit-api](https://www.npmjs.com/package/bybit-api)
   - [Hyperliquid JavaScript SDK: @siebly/hyperliquid-api](https://www.npmjs.com/package/@siebly/hyperliquid-api)
@@ -57,7 +57,7 @@ Contributions are very welcome, I will review any incoming pull requests. See th
 ## Installation
 
 ```
-npm install -save orderbooks
+npm install orderbooks
 ```
 
 ## Usage
@@ -191,13 +191,13 @@ const bestAsk = btcOrderBook.getBestAsk();
 const secondBestAsk = btcOrderBook.getBestAsk(1);
 // secondBestAsk = 9040.5
 
-const currentSpread = btcORderBook.getSpreadPercent();
+const currentSpread = btcOrderBook.getSpreadPercent();
 // currentSpread = 0.01
 ```
 
 ## Utility Methods
 
-The following ultity methods are exposed for each book:
+The following utility methods are exposed for each book:
 
 ```javascript
 const btcOrderBook = OrderBooks.getBook('BTCUSD');
@@ -242,6 +242,6 @@ old ones:
 
 ## Star History
 
-[![Star History Chart](https://api.star-history.com/svg?repos=sieblyio/bybit-api,sieblyio/okx-api,sieblyio/binance,sieblyio/bitget-api,sieblyio/bitmart-api,sieblyio/gateio-api,sieblyio/kucoin-api,sieblyio/coinbase-api,sieblyio/orderbooks,sieblyio/accountstate,sieblyio/awesome-crypto-examples&type=Date)](https://star-history.com/#sieblyio/bybit-api&sieblyio/okx-api&sieblyio/binance&sieblyio/bitget-api&sieblyio/bitmart-api&sieblyio/gateio-api&sieblyio/kucoin-api&sieblyio/coinbase-api&sieblyio/orderbooks&sieblyio/accountstate&sieblyio/awesome-crypto-examples&Date)
+[![Star History Chart](https://api.star-history.com/svg?repos=sieblyio/bybit-api,sieblyio/okx-api,sieblyio/binance,sieblyio/bitget-api,sieblyio/hyperliquid-api,sieblyio/kraken-api,sieblyio/htx-api,sieblyio/gateio-api,sieblyio/kucoin-api,sieblyio/coinbase-api,sieblyio/orderbooks,sieblyio/accountstate,sieblyio/awesome-crypto-examples&type=Date)](https://star-history.com/#sieblyio/bybit-api&sieblyio/okx-api&sieblyio/binance&sieblyio/bitget-api&sieblyio/hyperliquid-api&sieblyio/kraken-api&sieblyio/htx-api&sieblyio/gateio-api&sieblyio/kucoin-api&sieblyio/coinbase-api&sieblyio/orderbooks&sieblyio/accountstate&sieblyio/awesome-crypto-examples&Date)
 
 <!-- template_star_history_end -->
